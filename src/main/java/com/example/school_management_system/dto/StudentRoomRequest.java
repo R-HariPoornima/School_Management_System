@@ -1,4 +1,4 @@
-package com.example.school_management_system.DTO;
+package com.example.school_management_system.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-public class StudentRoomResponse {//used to get students associated with room (getstudentsbyroom)
+public class StudentRoomRequest {
     private String name;
     private Long roomNumber;
 }

@@ -1,6 +1,6 @@
 package com.example.school_management_system.Mapper;
 
-import com.example.school_management_system.DTO.*;
+import com.example.school_management_system.dto.*;
 import com.example.school_management_system.model.Address;
 import com.example.school_management_system.model.Club;
 import com.example.school_management_system.model.Student;

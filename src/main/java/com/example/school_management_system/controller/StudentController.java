@@ -1,6 +1,6 @@
 package com.example.school_management_system.controller;
 
-import com.example.school_management_system.DTO.*;
+import com.example.school_management_system.dto.*;
 import com.example.school_management_system.service.StudentService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;

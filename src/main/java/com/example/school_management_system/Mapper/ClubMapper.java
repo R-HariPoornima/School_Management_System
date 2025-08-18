@@ -1,7 +1,7 @@
 package com.example.school_management_system.Mapper;
 
-import com.example.school_management_system.DTO.ClubRequest;
-import com.example.school_management_system.DTO.ClubResponse;
+import com.example.school_management_system.dto.ClubRequest;
+import com.example.school_management_system.dto.ClubResponse;
 import com.example.school_management_system.model.Club;
 import com.example.school_management_system.model.Student;
 

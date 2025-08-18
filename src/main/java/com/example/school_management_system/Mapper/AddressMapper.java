@@ -1,7 +1,7 @@
 package com.example.school_management_system.Mapper;
 
-import com.example.school_management_system.DTO.AddressRequest;
-import com.example.school_management_system.DTO.AddressResponse;
+import com.example.school_management_system.dto.AddressRequest;
+import com.example.school_management_system.dto.AddressResponse;
 import com.example.school_management_system.model.Address;
 
 import java.util.Objects;

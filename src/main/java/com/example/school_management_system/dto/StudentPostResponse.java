@@ -1,4 +1,4 @@
-package com.example.school_management_system.DTO;
+package com.example.school_management_system.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

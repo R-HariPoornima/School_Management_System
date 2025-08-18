@@ -1,7 +1,7 @@
 package com.example.school_management_system.controller;
 
-import com.example.school_management_system.DTO.ClassroomRequest;
-import com.example.school_management_system.DTO.ClassroomResponse;
+import com.example.school_management_system.dto.ClassroomRequest;
+import com.example.school_management_system.dto.ClassroomResponse;
 import com.example.school_management_system.service.ClassroomService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;

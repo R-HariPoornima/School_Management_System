@@ -1,7 +1,7 @@
 package com.example.school_management_system.service;
 
-import com.example.school_management_system.DTO.ClassroomRequest;
-import com.example.school_management_system.DTO.ClassroomResponse;
+import com.example.school_management_system.dto.ClassroomRequest;
+import com.example.school_management_system.dto.ClassroomResponse;
 import com.example.school_management_system.Mapper.ClassroomMapper;
 import com.example.school_management_system.repository.ClassroomRepository;
 import com.example.school_management_system.repository.StudentRepository;

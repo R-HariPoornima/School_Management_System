@@ -20,7 +20,6 @@ import java.util.UUID;
         @Index(name = "index_student_name", columnList = "name")
 })
 public class Student {
-
     @Id
     @GeneratedValue(generator = "UUID")
     @GenericGenerator(name = "UUID", strategy = "org.hibernate.id.UUIDGenerator")
@@ -29,6 +28,12 @@ public class Student {
 
     @Column(name = "name")
     private String name;
+
+    @Column(unique=true,nullable = false)
+    private String username;
+
+    @Column(nullable = false)
+    private String password;
 
     @OneToOne(mappedBy = "student", cascade = CascadeType.ALL)
     @JsonManagedReference

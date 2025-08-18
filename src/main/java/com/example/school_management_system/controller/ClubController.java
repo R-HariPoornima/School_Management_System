@@ -1,7 +1,7 @@
 package com.example.school_management_system.controller;
 
-import com.example.school_management_system.DTO.ClubRequest;
-import com.example.school_management_system.DTO.ClubResponse;
+import com.example.school_management_system.dto.ClubRequest;
+import com.example.school_management_system.dto.ClubResponse;
 import com.example.school_management_system.service.ClubService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;

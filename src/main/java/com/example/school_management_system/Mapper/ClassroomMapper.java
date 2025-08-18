@@ -1,9 +1,9 @@
 package com.example.school_management_system.Mapper;
 
-import com.example.school_management_system.DTO.ClassroomRequest;
-import com.example.school_management_system.DTO.ClassroomResponse;
-import com.example.school_management_system.DTO.ClassroomSimpleResponse;
-import com.example.school_management_system.DTO.StudentSimpleResponse;
+import com.example.school_management_system.dto.ClassroomRequest;
+import com.example.school_management_system.dto.ClassroomResponse;
+import com.example.school_management_system.dto.ClassroomSimpleResponse;
+import com.example.school_management_system.dto.StudentSimpleResponse;
 import com.example.school_management_system.model.Classroom;
 
 import java.util.ArrayList;

@@ -1,6 +1,6 @@
 package com.example.school_management_system.service;
 
-import com.example.school_management_system.DTO.*;
+import com.example.school_management_system.dto.*;
 import com.example.school_management_system.Mapper.StudentMapper;
 import com.example.school_management_system.model.Address;
 import com.example.school_management_system.model.Club;
@@ -13,7 +13,6 @@ import jakarta.persistence.PersistenceContext;
 import jakarta.persistence.Tuple;
 import jakarta.persistence.criteria.*;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
